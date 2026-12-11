@@ -7,6 +7,8 @@ public class Main {
         int b = 10;
         int sum = 0;
 
+        System.out.println("Welcome!");
+
     }
     public static int sub(int a, int b) {
         return a - b;
